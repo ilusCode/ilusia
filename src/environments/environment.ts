@@ -3,7 +3,11 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: false
+  production: false,
+  loginEmail: 'x@x.com',
+  loginPassword: 'ilusiaPassword',
+  jwtSecret: 'ilusia-secret-2026',
+  jwtTtl: 3600
 };
 
 /*
