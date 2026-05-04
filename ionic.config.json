@@ -1,0 +1,7 @@
+{
+  "name": "ilusia",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
